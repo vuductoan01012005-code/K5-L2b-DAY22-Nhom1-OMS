@@ -12,4 +12,4 @@
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
 | 1 | Nguyễn Thanh Sơn|2A202603318 |Thực hiện gán nhãn w01-w11, 8 ảnh pose và viết report |
-| 2 |Vũ Đức Toàn |2A202604068 |ửa OMS trên w11–w20,gán độc lập lần hai trên các ảnh OMS và pose đã chỉ định, rồi bàn giao cho người reviewer, qc|
+| 2 |Vũ Đức Toàn |2A202604068 |Sửa OMS trên w11–w20,gán độc lập lần hai trên các ảnh OMS và pose đã chỉ định, rồi bàn giao cho người reviewer và qc|
