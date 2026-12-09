@@ -1,0 +1,16 @@
+# Ngưỡng lab Day 22. IoU theo cạnh ngắn của box gold.
+# [20, 50) dùng 0.70; >= 50 dùng 0.85. Dưới 20 px: không chấm IoU (N/A + review).
+association_iou: 0.5
+iou_pass:
+  small_min_px: 20
+  small_max_px: 50
+  small_iou: 0.70
+  large_iou: 0.85
+item_min_short_side_px: 20
+pose_visible_tol_px: 5
+pose_occluded_tol_px: 20
+pose_min_visible: 6
+attr_accuracy_min: 0.98
+release_max_error_rate: 0.05
+rework_error_rate: 0.10
+same_type_rework_count: 3

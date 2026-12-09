@@ -1,0 +1,16 @@
+{
+  "id": "oms_v1",
+  "classes": {
+    "person": {
+      "seat": ["S1", "S2", "S3", "S4", "S5"],
+      "age": ["adult", "child"],
+      "belt": ["fastened", "not_fastened", "unknown"]
+    },
+    "child_seat": {
+      "seat": ["S1", "S2", "S3", "S4", "S5"]
+    },
+    "item": {
+      "seat": ["S1", "S2", "S3", "S4", "S5", "floor", "other"]
+    }
+  }
+}

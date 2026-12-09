@@ -1,0 +1,127 @@
+[
+  {
+    "name": "person",
+    "type": "skeleton",
+    "color": "#3485fb",
+    "attributes": [
+      {
+        "name": "seat",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "default_value": "S3"
+      }
+    ],
+    "sublabels": [
+      {
+        "name": "1",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "2",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "3",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "4",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "5",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "6",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "7",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "8",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "9",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "10",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "11",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "12",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "13",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "14",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "15",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "16",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      },
+      {
+        "name": "17",
+        "type": "points",
+        "color": "#3485fb",
+        "attributes": []
+      }
+    ],
+    "svg": "<line x1=\"50\" y1=\"15\" x2=\"56\" y2=\"12\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"2\"></line><line x1=\"50\" y1=\"15\" x2=\"44\" y2=\"12\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"3\"></line><line x1=\"56\" y1=\"12\" x2=\"64\" y2=\"16\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"2\" data-node-to=\"4\"></line><line x1=\"44\" y1=\"12\" x2=\"36\" y2=\"16\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"3\" data-node-to=\"5\"></line><line x1=\"65\" y1=\"29\" x2=\"35\" y2=\"29\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"6\" data-node-to=\"7\"></line><line x1=\"65\" y1=\"29\" x2=\"73\" y2=\"44\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"6\" data-node-to=\"8\"></line><line x1=\"73\" y1=\"44\" x2=\"78\" y2=\"58\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"8\" data-node-to=\"10\"></line><line x1=\"35\" y1=\"29\" x2=\"27\" y2=\"44\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"7\" data-node-to=\"9\"></line><line x1=\"27\" y1=\"44\" x2=\"22\" y2=\"58\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"9\" data-node-to=\"11\"></line><line x1=\"65\" y1=\"29\" x2=\"59\" y2=\"57\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"6\" data-node-to=\"12\"></line><line x1=\"35\" y1=\"29\" x2=\"41\" y2=\"57\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"7\" data-node-to=\"13\"></line><line x1=\"59\" y1=\"57\" x2=\"41\" y2=\"57\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"12\" data-node-to=\"13\"></line><line x1=\"59\" y1=\"57\" x2=\"62\" y2=\"74\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"12\" data-node-to=\"14\"></line><line x1=\"62\" y1=\"74\" x2=\"65\" y2=\"93\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"14\" data-node-to=\"16\"></line><line x1=\"41\" y1=\"57\" x2=\"38\" y2=\"74\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"13\" data-node-to=\"15\"></line><line x1=\"38\" y1=\"74\" x2=\"35\" y2=\"93\" stroke=\"black\" stroke-width=\"0.5\" data-type=\"edge\" data-node-from=\"15\" data-node-to=\"17\"></line><circle r=\"0.75\" cx=\"50\" cy=\"15\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"1\" data-node-id=\"1\" data-label-name=\"1\"></circle><circle r=\"0.75\" cx=\"56\" cy=\"12\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"2\" data-node-id=\"2\" data-label-name=\"2\"></circle><circle r=\"0.75\" cx=\"44\" cy=\"12\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"3\" data-node-id=\"3\" data-label-name=\"3\"></circle><circle r=\"0.75\" cx=\"64\" cy=\"16\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"4\" data-node-id=\"4\" data-label-name=\"4\"></circle><circle r=\"0.75\" cx=\"36\" cy=\"16\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"5\" data-node-id=\"5\" data-label-name=\"5\"></circle><circle r=\"0.75\" cx=\"65\" cy=\"29\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"6\" data-node-id=\"6\" data-label-name=\"6\"></circle><circle r=\"0.75\" cx=\"35\" cy=\"29\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"7\" data-node-id=\"7\" data-label-name=\"7\"></circle><circle r=\"0.75\" cx=\"73\" cy=\"44\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"8\" data-node-id=\"8\" data-label-name=\"8\"></circle><circle r=\"0.75\" cx=\"27\" cy=\"44\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"9\" data-node-id=\"9\" data-label-name=\"9\"></circle><circle r=\"0.75\" cx=\"78\" cy=\"58\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"10\" data-node-id=\"10\" data-label-name=\"10\"></circle><circle r=\"0.75\" cx=\"22\" cy=\"58\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"11\" data-node-id=\"11\" data-label-name=\"11\"></circle><circle r=\"0.75\" cx=\"59\" cy=\"57\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"12\" data-node-id=\"12\" data-label-name=\"12\"></circle><circle r=\"0.75\" cx=\"41\" cy=\"57\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"13\" data-node-id=\"13\" data-label-name=\"13\"></circle><circle r=\"0.75\" cx=\"62\" cy=\"74\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"14\" data-node-id=\"14\" data-label-name=\"14\"></circle><circle r=\"0.75\" cx=\"38\" cy=\"74\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"15\" data-node-id=\"15\" data-label-name=\"15\"></circle><circle r=\"0.75\" cx=\"65\" cy=\"93\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"16\" data-node-id=\"16\" data-label-name=\"16\"></circle><circle r=\"0.75\" cx=\"35\" cy=\"93\" stroke-width=\"0.1\" data-type=\"element node\" data-element-id=\"17\" data-node-id=\"17\" data-label-name=\"17\"></circle>"
+  }
+]

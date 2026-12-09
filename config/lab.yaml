@@ -1,0 +1,17 @@
+lab_id: day22-oms
+schema_version: oms_v1
+pose_schema: pose17_v1
+thresholds: config/thresholds.yaml
+seat_map: config/seat_maps/zoe_rear.json
+images_dir: data/images
+manifest: data/manifests/images.jsonl
+student_slices:
+  calibration: 4
+  work: 20
+  pose_required: 8
+  double_oms: 5
+  double_pose: 3
+demo_allowlist:
+  - day22-demo-oms
+  - day22-demo-pose
+status: OFFLINE_READY

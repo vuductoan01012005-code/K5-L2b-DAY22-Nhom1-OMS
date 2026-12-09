@@ -1,0 +1,94 @@
+[
+  {
+    "name": "person",
+    "type": "rectangle",
+    "color": "#3485fb",
+    "attributes": [
+      {
+        "name": "seat",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "default_value": "S3"
+      },
+      {
+        "name": "age",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "adult",
+          "child"
+        ],
+        "default_value": "adult"
+      },
+      {
+        "name": "belt",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "fastened",
+          "not_fastened",
+          "unknown"
+        ],
+        "default_value": "unknown"
+      },
+      {
+        "name": "can_review",
+        "input_type": "checkbox",
+        "mutable": true,
+        "values": [
+          "false"
+        ],
+        "default_value": "false"
+      }
+    ]
+  },
+  {
+    "name": "child_seat",
+    "type": "rectangle",
+    "color": "#ae76fc",
+    "attributes": [
+      {
+        "name": "seat",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "default_value": "S3"
+      }
+    ]
+  },
+  {
+    "name": "item",
+    "type": "rectangle",
+    "color": "#f09a32",
+    "attributes": [
+      {
+        "name": "seat",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "floor",
+          "other"
+        ],
+        "default_value": "S3"
+      }
+    ]
+  }
+]

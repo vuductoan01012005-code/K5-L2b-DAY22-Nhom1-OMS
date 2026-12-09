@@ -1,0 +1,21 @@
+{
+  "id": "zoe_rear_v1",
+  "vehicle": "Renault Zoe",
+  "source": "SVIRO synthetic rear-bench camera",
+  "camera_id": "sviro_zoe_rear",
+  "view": "looking_rear_bench",
+  "image_note": "Băng sau 3 chỗ. Trái ảnh = S3, giữa = S4, phải ảnh = S5. Camera không nhìn S1/S2. Các ảnh đã chọn không có người ngồi giữa; S4 vẫn là ghế thật, để trống.",
+  "seats": {
+    "S1": "not_present",
+    "S2": "not_present",
+    "S3": "observable",
+    "S4": "observable",
+    "S5": "observable"
+  },
+  "bands_x_fraction": {
+    "S3": [0.0, 0.35],
+    "S4": [0.35, 0.65],
+    "S5": [0.65, 1.0]
+  },
+  "ambiguous_band_half_width": 0.04
+}
