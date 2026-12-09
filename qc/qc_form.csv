@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,exports/after/oms.xml; reports/after/summary.json n_images=20 n_boxes=39 n_error=0; child person at d22_wb04.jpg d22_wb05.jpg d22_wb08.jpg d22_wb13.jpg d22_wb15.jpg d22_wb17.jpg d22_wb18.jpg d22_wb20.jpg,Vũ Đức Toàn
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,exports/after/oms.xml; child_seat S3 at d22_wb06.jpg d22_wb07.jpg; child_seat S5 at d22_wb16.jpg d22_wb20.jpg; child_seat S3 at d22_wb13.jpg d22_wb18.jpg,Nguyễn Thanh Sơn
+3,Seat đúng seat map và trùng ghế có lý do?,yes,config/seat_maps/zoe_rear.json zoe_rear_v1; S3 left S5 right S4 observable and empty; reports/after/issues.csv has no E_SEAT_LAYOUT; no S1 or S2 boxes,Vũ Đức Toàn
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,reports/after/issues.csv has 8 R_PENDING entries at d22_wb04.jpg d22_wb05.jpg d22_wb08.jpg d22_wb13.jpg d22_wb15.jpg d22_wb17.jpg d22_wb18.jpg d22_wb20.jpg; these child boxes have can_review=true in exports/after/oms.xml,Nguyễn Thanh Sơn
+5,Belt khớp bằng chứng nhìn thấy?,yes,exports/after/oms.xml person boxes use belt=not_fastened or belt=unknown; added child boxes use belt=unknown where diagonal belt evidence is not visible; reports/after/issues.csv has no R_BELT_OCC,Vũ Đức Toàn
+6,Item đủ cỡ và không phải bộ phận xe?,yes,exports/after/oms.xml item boxes at d22_wb10.jpg S3 d22_wb12.jpg S5 d22_wb13.jpg S5 d22_wb16.jpg S3 d22_wb19.jpg S3; reports/after/issues.csv has no R_SMALL_ITEM,Nguyễn Thanh Sơn
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,exports/after/oms.xml; reports/after/issues.csv has no E_BBOX; d22_wb01.jpg person occluded=1; d22_wb13.jpg person occluded=1; boxes follow visible extents,Vũ Đức Toàn
+8,Đã lưu và export XML đủ thuộc tính?,yes,exports/after/oms.xml and exports/after/pose.xml; reports/after/summary.json n_images=20 n_boxes=39 n_poses=8 n_error=0; CVAT for images 1.1 files normalized and checked,Nguyễn Thanh Sơn

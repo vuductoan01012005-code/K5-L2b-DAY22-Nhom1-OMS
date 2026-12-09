@@ -1,0 +1,12 @@
+image,issue,status,reason,reviewer
+d22_wb04.jpg,"R_CHILD_REVIEW_FLAG: Set can_review=true on a child box or review the age label",fixed,"Reviewer confirmed this is a child on a child seat and set can_review=true in exports/after/oms.xml",Vũ Đức Toàn
+d22_wb05.jpg,"R_CHILD_REVIEW_FLAG: Set can_review=true on a child box or review the age label",fixed,"Reviewer confirmed this is a child on a child seat and set can_review=true in exports/after/oms.xml",Vũ Đức Toàn
+d22_wb08.jpg,"R_CHILD_REVIEW_FLAG: Set can_review=true on a child box or review the age label",fixed,"Reviewer confirmed this is a child on a child seat and set can_review=true in exports/after/oms.xml",Vũ Đức Toàn
+d22_wb04.jpg,"R_PENDING: can_review is set",confirmed,"Child box was checked against d22_wb04.jpg and can_review=true is intentionally retained for review",Nguyễn Thanh Sơn
+d22_wb05.jpg,"R_PENDING: can_review is set",confirmed,"Child box was checked against d22_wb05.jpg and can_review=true is intentionally retained for review",Nguyễn Thanh Sơn
+d22_wb08.jpg,"R_PENDING: can_review is set",confirmed,"Child box was checked against d22_wb08.jpg and can_review=true is intentionally retained for review",Nguyễn Thanh Sơn
+d22_wb13.jpg,"R_PENDING: can_review is set",confirmed,"Person S3 child box was added after visual review and can_review=true is set",Nguyễn Thanh Sơn
+d22_wb15.jpg,"R_PENDING: can_review is set",confirmed,"Person S5 child box was added after visual review and can_review=true is set",Nguyễn Thanh Sơn
+d22_wb17.jpg,"R_PENDING: can_review is set",confirmed,"Person S3 child box was added after visual review and can_review=true is set",Nguyễn Thanh Sơn
+d22_wb18.jpg,"R_PENDING: can_review is set",confirmed,"Person S3 child box was added after visual review and can_review=true is set",Nguyễn Thanh Sơn
+d22_wb20.jpg,"R_PENDING: can_review is set",confirmed,"Person S5 child box was added after visual review and can_review=true is set",Nguyễn Thanh Sơn
