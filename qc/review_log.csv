@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 image,issue,status,reason,reviewer
 d22_wb04.jpg,"R_CHILD_REVIEW_FLAG: Set can_review=true on a child box or review the age label",fixed,"Reviewer confirmed this is a child on a child seat and set can_review=true in exports/after/oms.xml",Vũ Đức Toàn
 d22_wb05.jpg,"R_CHILD_REVIEW_FLAG: Set can_review=true on a child box or review the age label",fixed,"Reviewer confirmed this is a child on a child seat and set can_review=true in exports/after/oms.xml",Vũ Đức Toàn
